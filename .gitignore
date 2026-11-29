@@ -8,7 +8,6 @@ venv/
 
 # API keys and secrets
 .env
-
 # Streamlit
 .streamlit/secrets.toml
 
